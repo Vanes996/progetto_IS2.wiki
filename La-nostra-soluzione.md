@@ -1,0 +1,1 @@
+La soluzione a cui abbiamo pensato è di creare un nuovo motore di ricerca, interno alla facoltà, che permetta agli studenti di fare domande riguardo ai dubbi che hanno, piuttosto che riempire la mail dell'università 
